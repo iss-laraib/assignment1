@@ -1,0 +1,260 @@
+/* BookWorm - Custom Styles
+   A cozy, handmade-looking website for book lovers
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #2c3e50;
+    background-color: #fef9f4;
+}
+
+/* Custom color theme - warm and bookish */
+:root {
+    --book-brown: #8b6b4d;
+    --book-light: #f5e6d3;
+    --book-accent: #c17b5c;
+    --book-pages: #fff9f0;
+    --book-text: #3a2c1b;
+}
+
+/* Gradient backgrounds */
+.bg-gradient-warm {
+    background: linear-gradient(135deg, #f5e6d3 0%, #f8d9c4 100%);
+}
+
+.bg-gradient-book {
+    background: linear-gradient(45deg, #c17b5c, #a88b6e);
+}
+
+/* Navigation customization */
+.navbar {
+    background-color: var(--book-brown) !important;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.8rem;
+    color: #ffd9b0 !important;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.nav-link {
+    color: #fff3e0 !important;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #ffd9b0 !important;
+    transform: translateY(-2px);
+}
+
+/* Card styles - handmade look */
+.card {
+    border: none;
+    border-radius: 15px;
+    background: var(--book-pages);
+    box-shadow: 0 5px 15px rgba(139, 107, 77, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(139, 107, 77, 0.3);
+}
+
+.card-title {
+    color: var(--book-brown);
+    font-weight: bold;
+}
+
+/* Button styles - not too perfect */
+.btn-custom {
+    background: linear-gradient(45deg, #c17b5c, #a88b6e);
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+.btn-custom:hover {
+    background: linear-gradient(45deg, #a88b6e, #c17b5c);
+    color: white;
+    transform: scale(1.05);
+    box-shadow: 0 5px 12px rgba(0,0,0,0.3);
+}
+
+/* Hero section */
+.hero-section {
+    background: linear-gradient(145deg, #f5e6d3, #f8d9c4);
+    padding: 80px 0;
+    border-bottom: 5px solid #c17b5c;
+}
+
+.hero-title {
+    font-size: 3rem;
+    color: #3a2c1b;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Progress bars - handmade look */
+.progress {
+    height: 25px;
+    border-radius: 15px;
+    background-color: #e0d1c0;
+    border: 1px solid #8b6b4d;
+}
+
+.progress-bar {
+    background: linear-gradient(45deg, #c17b5c, #a88b6e);
+    border-radius: 15px;
+    color: white;
+    font-weight: bold;
+    line-height: 25px;
+}
+
+/* Badge styles */
+.badge-book {
+    background: var(--book-accent);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
+/* Price badge special */
+.price-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: linear-gradient(45deg, #c17b5c, #d48c6b);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 30px;
+    font-weight: bold;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+    transform: rotate(5deg);
+}
+
+/* Testimonials carousel */
+.carousel-item {
+    padding: 40px;
+    background: var(--book-pages);
+    border-radius: 20px;
+    border: 1px solid #e0d1c0;
+}
+
+/* Footer styles */
+.footer {
+    background: #2c3e50;
+    color: #ecf0f1;
+    padding: 40px 0 20px;
+    margin-top: 50px;
+}
+
+.footer a {
+    color: #f5e6d3;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer a:hover {
+    color: #c17b5c;
+}
+
+.social-icon {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 50%;
+    text-align: center;
+    line-height: 40px;
+    margin: 0 5px;
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+    background: #c17b5c;
+    transform: translateY(-3px);
+}
+
+/* Form validation styles */
+.form-control.is-valid {
+    border-color: #28a745;
+    background-image: none;
+}
+
+.form-control.is-invalid {
+    border-color: #dc3545;
+    background-image: none;
+}
+
+/* Team member cards */
+.team-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid #c17b5c;
+    object-fit: cover;
+    margin: 0 auto 15px;
+}
+
+/* Timeline */
+.timeline-item {
+    position: relative;
+    padding-left: 30px;
+    margin-bottom: 30px;
+}
+
+.timeline-item::before {
+    content: '📖';
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 1.2rem;
+}
+
+/* Modal customization */
+.modal-content {
+    background: var(--book-pages);
+    border: 2px solid #c17b5c;
+    border-radius: 20px;
+}
+
+/* Hover animations */
+.hover-scale {
+    transition: transform 0.3s ease;
+}
+
+.hover-scale:hover {
+    transform: scale(1.03);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .navbar-brand {
+        font-size: 1.4rem;
+    }
+    
+    .price-badge {
+        position: relative;
+        display: inline-block;
+        top: 0;
+        right: 0;
+        margin-bottom: 10px;
+    }
+}
